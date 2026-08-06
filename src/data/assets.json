@@ -1,0 +1,811 @@
+{
+  "mockups": [
+    {
+      "id": "mockup-1717-infinite-floblue",
+      "src": "/design-mockups/infinite waves - 1717-heavyweight/1717-infinite-floblue.jpg",
+      "title": "Infinite Floblue",
+      "family": "Infinite Waves"
+    },
+    {
+      "id": "mockup-1717-infinite-ivory-gold",
+      "src": "/design-mockups/infinite waves - 1717-heavyweight/1717-infinite-ivory-gold.jpg",
+      "title": "Infinite Ivory Gold",
+      "family": "Infinite Waves"
+    },
+    {
+      "id": "mockup-1717-infinite-ivory-water",
+      "src": "/design-mockups/infinite waves - 1717-heavyweight/1717-infinite-ivory-water.jpg",
+      "title": "Infinite Ivory Water",
+      "family": "Infinite Waves"
+    },
+    {
+      "id": "mockup-1717-infinite-lightgreen",
+      "src": "/design-mockups/infinite waves - 1717-heavyweight/1717-infinite-lightgreen.jpg",
+      "title": "Infinite Lightgreen",
+      "family": "Infinite Waves"
+    },
+    {
+      "id": "mockup-1717-infinite-melon",
+      "src": "/design-mockups/infinite waves - 1717-heavyweight/1717-infinite-melon.jpg",
+      "title": "Infinite Melon",
+      "family": "Infinite Waves"
+    },
+    {
+      "id": "mockup-1717-infinite-mustard",
+      "src": "/design-mockups/infinite waves - 1717-heavyweight/1717-infinite-mustard.jpg",
+      "title": "Infinite Mustard",
+      "family": "Infinite Waves"
+    },
+    {
+      "id": "mockup-1717-infinite-pepper",
+      "src": "/design-mockups/infinite waves - 1717-heavyweight/1717-infinite-pepper.jpg",
+      "title": "Infinite Pepper",
+      "family": "Infinite Waves"
+    },
+    {
+      "id": "mockup-1717-infinite-seaglass-water",
+      "src": "/design-mockups/infinite waves - 1717-heavyweight/1717-infinite-seaglass-water.jpg",
+      "title": "Infinite Seaglass Water",
+      "family": "Infinite Waves"
+    },
+    {
+      "id": "mockup-1717-infinite-terracotta",
+      "src": "/design-mockups/infinite waves - 1717-heavyweight/1717-infinite-terracotta.jpg",
+      "title": "Infinite Terracotta",
+      "family": "Infinite Waves"
+    },
+    {
+      "id": "mockup-1717-infinite-yam",
+      "src": "/design-mockups/infinite waves - 1717-heavyweight/1717-infinite-yam.jpg",
+      "title": "Infinite Yam",
+      "family": "Infinite Waves"
+    },
+    {
+      "id": "mockup-1717-camp-badge-grass",
+      "src": "/design-mockups/other designs/1717-camp-badge-grass.jpg",
+      "title": "Camp Badge Grass",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-1717-camp-badge",
+      "src": "/design-mockups/other designs/1717-camp-badge.jpg",
+      "title": "Camp Badge",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-1717-camp-pocket",
+      "src": "/design-mockups/other designs/1717-camp-pocket.jpg",
+      "title": "Camp Pocket",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-1717-cloud-badge",
+      "src": "/design-mockups/other designs/1717-cloud-badge.jpg",
+      "title": "Cloud Badge",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-1717-compass-badge",
+      "src": "/design-mockups/other designs/1717-compass-badge.jpg",
+      "title": "Compass Badge",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-1717-for-the-trees-yam",
+      "src": "/design-mockups/other designs/1717-for-the-trees-yam.jpg",
+      "title": "For The Trees Yam",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-1717-for-the-trees",
+      "src": "/design-mockups/other designs/1717-for-the-trees.jpg",
+      "title": "For The Trees",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-1717-longwave",
+      "src": "/design-mockups/other designs/1717-longwave.jpg",
+      "title": "Longwave",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-1717-rivertides-floblue",
+      "src": "/design-mockups/other designs/1717-rivertides-floblue.jpg",
+      "title": "Rivertides Floblue",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-1717-rivertides-pepper",
+      "src": "/design-mockups/other designs/1717-rivertides-pepper.jpg",
+      "title": "Rivertides Pepper",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-1717-secrets",
+      "src": "/design-mockups/other designs/1717-secrets.jpg",
+      "title": "Secrets",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-1717-shortwave",
+      "src": "/design-mockups/other designs/1717-shortwave.jpg",
+      "title": "Shortwave",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-1717-wavy-stamp",
+      "src": "/design-mockups/other designs/1717-wavy-stamp.jpg",
+      "title": "Wavy Stamp",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-1717-wavy",
+      "src": "/design-mockups/other designs/1717-wavy.jpg",
+      "title": "Wavy",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-1745-amethyst-infinitewaves",
+      "src": "/design-mockups/other designs/1745-amethyst-infinitewaves.jpg",
+      "title": "Amethyst Infinitewaves",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-1745-citrine-highsun",
+      "src": "/design-mockups/other designs/1745-citrine-highsun.jpg",
+      "title": "Citrine Highsun",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-1745-seaglass-campbadge",
+      "src": "/design-mockups/other designs/1745-seaglass-campbadge.jpg",
+      "title": "Seaglass Campbadge",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-1745-seaglass-classic-dusk",
+      "src": "/design-mockups/other designs/1745-seaglass-classic-dusk.jpg",
+      "title": "Seaglass Classic Dusk",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-1745-seaglass-highsun",
+      "src": "/design-mockups/other designs/1745-seaglass-highsun.jpg",
+      "title": "Seaglass Highsun",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-1745-seaglass-infinitewaves",
+      "src": "/design-mockups/other designs/1745-seaglass-infinitewaves.jpg",
+      "title": "Seaglass Infinitewaves",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-1745-seaglass-openair",
+      "src": "/design-mockups/other designs/1745-seaglass-openair.jpg",
+      "title": "Seaglass Openair",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-1745-smoke-campbadge",
+      "src": "/design-mockups/other designs/1745-smoke-campbadge.jpg",
+      "title": "Smoke Campbadge",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-1745-smoke-classic-coords",
+      "src": "/design-mockups/other designs/1745-smoke-classic-coords.jpg",
+      "title": "Smoke Classic Coords",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-1745-smoke-infinitewaves",
+      "src": "/design-mockups/other designs/1745-smoke-infinitewaves.jpg",
+      "title": "Smoke Infinitewaves",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-1745-smoke-openair",
+      "src": "/design-mockups/other designs/1745-smoke-openair.jpg",
+      "title": "Smoke Openair",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-3023-womensboxy-ivory-classic-coords",
+      "src": "/design-mockups/other designs/3023-womensboxy-ivory-classic-coords.jpg",
+      "title": "Womensboxy Ivory Classic Coords",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-3023-womensboxy-ivory-cloud-badge",
+      "src": "/design-mockups/other designs/3023-womensboxy-ivory-cloud-badge.jpg",
+      "title": "Womensboxy Ivory Cloud Badge",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-3023-womensboxy-ivory-coords",
+      "src": "/design-mockups/other designs/3023-womensboxy-ivory-coords.jpg",
+      "title": "Womensboxy Ivory Coords",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-3023-womensboxy-ivory-highsun-alternate",
+      "src": "/design-mockups/other designs/3023-womensboxy-ivory-highsun-alternate.jpg",
+      "title": "Womensboxy Ivory Highsun Alternate",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-3023-womensboxy-ivory-infiinitewaves-dusk",
+      "src": "/design-mockups/other designs/3023-womensboxy-ivory-infiinitewaves-dusk.jpg",
+      "title": "Womensboxy Ivory Infiinitewaves Dusk",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-3023-womensboxy-neoncantalooupe-classic-coords",
+      "src": "/design-mockups/other designs/3023-womensboxy-neoncantalooupe-classic-coords.jpg",
+      "title": "Womensboxy Neoncantalooupe Classic Coords",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-3023-womensboxy-neoncantaloupe-highsun",
+      "src": "/design-mockups/other designs/3023-womensboxy-neoncantaloupe-highsun.jpg",
+      "title": "Womensboxy Neoncantaloupe Highsun",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-3023-womensboxy-neonyellow-highsun",
+      "src": "/design-mockups/other designs/3023-womensboxy-neonyellow-highsun.jpg",
+      "title": "Womensboxy Neonyellow Highsun",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-3023-womensboxy-pepper-classic-coords",
+      "src": "/design-mockups/other designs/3023-womensboxy-pepper-classic-coords.jpg",
+      "title": "Womensboxy Pepper Classic Coords",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-3023-womensboxy-pepper-highsun-alternate-2",
+      "src": "/design-mockups/other designs/3023-womensboxy-pepper-highsun-alternate-2.jpg",
+      "title": "Womensboxy Pepper Highsun Alternate 2",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-3023-womensboxy-pepper-highsun-alternate",
+      "src": "/design-mockups/other designs/3023-womensboxy-pepper-highsun-alternate.jpg",
+      "title": "Womensboxy Pepper Highsun Alternate",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-3023-womensboxy-pepper-highsun",
+      "src": "/design-mockups/other designs/3023-womensboxy-pepper-highsun.jpg",
+      "title": "Womensboxy Pepper Highsun",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-3023-womensboxy-pepper-sunlogotype",
+      "src": "/design-mockups/other designs/3023-womensboxy-pepper-sunlogotype.jpg",
+      "title": "Womensboxy Pepper Sunlogotype",
+      "family": "Other Designs"
+    },
+    {
+      "id": "mockup-1717-classic-blossom-canopy",
+      "src": "/design-mockups/classic design - 1717-heavyweight/1717-classic-blossom-canopy.jpg",
+      "title": "Classic Blossom Canopy",
+      "family": "Classic"
+    },
+    {
+      "id": "mockup-1717-classic-blossom-dusk",
+      "src": "/design-mockups/classic design - 1717-heavyweight/1717-classic-blossom-dusk.jpg",
+      "title": "Classic Blossom Dusk",
+      "family": "Classic"
+    },
+    {
+      "id": "mockup-1717-classic-blossom-ink",
+      "src": "/design-mockups/classic design - 1717-heavyweight/1717-classic-blossom-ink.jpg",
+      "title": "Classic Blossom Ink",
+      "family": "Classic"
+    },
+    {
+      "id": "mockup-1717-classic-butter-canopy",
+      "src": "/design-mockups/classic design - 1717-heavyweight/1717-classic-butter-canopy.jpg",
+      "title": "Classic Butter Canopy",
+      "family": "Classic"
+    },
+    {
+      "id": "mockup-1717-classic-butter-grass",
+      "src": "/design-mockups/classic design - 1717-heavyweight/1717-classic-butter-grass.jpg",
+      "title": "Classic Butter Grass",
+      "family": "Classic"
+    },
+    {
+      "id": "mockup-1717-classic-dusk",
+      "src": "/design-mockups/classic design - 1717-heavyweight/1717-classic-dusk.jpg",
+      "title": "Classic Dusk",
+      "family": "Classic"
+    },
+    {
+      "id": "mockup-1717-classic-floblue",
+      "src": "/design-mockups/classic design - 1717-heavyweight/1717-classic-floblue.jpg",
+      "title": "Classic Floblue",
+      "family": "Classic"
+    },
+    {
+      "id": "mockup-1717-classic-islandreef-canopy",
+      "src": "/design-mockups/classic design - 1717-heavyweight/1717-classic-islandreef-canopy.jpg",
+      "title": "Classic Islandreef Canopy",
+      "family": "Classic"
+    },
+    {
+      "id": "mockup-1717-classic-ivory-canopy",
+      "src": "/design-mockups/classic design - 1717-heavyweight/1717-classic-ivory-canopy.jpg",
+      "title": "Classic Ivory Canopy",
+      "family": "Classic"
+    },
+    {
+      "id": "mockup-1717-classic-ivory-dusk",
+      "src": "/design-mockups/classic design - 1717-heavyweight/1717-classic-ivory-dusk.jpg",
+      "title": "Classic Ivory Dusk",
+      "family": "Classic"
+    },
+    {
+      "id": "mockup-1717-classic-ivory-gold",
+      "src": "/design-mockups/classic design - 1717-heavyweight/1717-classic-ivory-gold.jpg",
+      "title": "Classic Ivory Gold",
+      "family": "Classic"
+    },
+    {
+      "id": "mockup-1717-classic-ivory-grass",
+      "src": "/design-mockups/classic design - 1717-heavyweight/1717-classic-ivory-grass.jpg",
+      "title": "Classic Ivory Grass",
+      "family": "Classic"
+    },
+    {
+      "id": "mockup-1717-classic-ivory-ink",
+      "src": "/design-mockups/classic design - 1717-heavyweight/1717-classic-ivory-ink.jpg",
+      "title": "Classic Ivory Ink",
+      "family": "Classic"
+    },
+    {
+      "id": "mockup-1717-classic-ivory-melon",
+      "src": "/design-mockups/classic design - 1717-heavyweight/1717-classic-ivory-melon.jpg",
+      "title": "Classic Ivory Melon",
+      "family": "Classic"
+    },
+    {
+      "id": "mockup-1717-classic-ivory-water",
+      "src": "/design-mockups/classic design - 1717-heavyweight/1717-classic-ivory-water.jpg",
+      "title": "Classic Ivory Water",
+      "family": "Classic"
+    },
+    {
+      "id": "mockup-1717-classic-lightgreen",
+      "src": "/design-mockups/classic design - 1717-heavyweight/1717-classic-lightgreen.jpg",
+      "title": "Classic Lightgreen",
+      "family": "Classic"
+    },
+    {
+      "id": "mockup-1717-classic-melon",
+      "src": "/design-mockups/classic design - 1717-heavyweight/1717-classic-melon.jpg",
+      "title": "Classic Melon",
+      "family": "Classic"
+    },
+    {
+      "id": "mockup-1717-classic-mustard",
+      "src": "/design-mockups/classic design - 1717-heavyweight/1717-classic-mustard.jpg",
+      "title": "Classic Mustard",
+      "family": "Classic"
+    },
+    {
+      "id": "mockup-1717-classic-pepper-gold",
+      "src": "/design-mockups/classic design - 1717-heavyweight/1717-classic-pepper-gold.jpg",
+      "title": "Classic Pepper Gold",
+      "family": "Classic"
+    },
+    {
+      "id": "mockup-1717-classic-pepper",
+      "src": "/design-mockups/classic design - 1717-heavyweight/1717-classic-pepper.jpg",
+      "title": "Classic Pepper",
+      "family": "Classic"
+    },
+    {
+      "id": "mockup-1717-classic-terracotta",
+      "src": "/design-mockups/classic design - 1717-heavyweight/1717-classic-terracotta.jpg",
+      "title": "Classic Terracotta",
+      "family": "Classic"
+    },
+    {
+      "id": "mockup-1717-classic-violet",
+      "src": "/design-mockups/classic design - 1717-heavyweight/1717-classic-violet.jpg",
+      "title": "Classic Violet",
+      "family": "Classic"
+    },
+    {
+      "id": "mockup-1717-classic-yam",
+      "src": "/design-mockups/classic design - 1717-heavyweight/1717-classic-yam.jpg",
+      "title": "Classic Yam",
+      "family": "Classic"
+    },
+    {
+      "id": "mockup-1717-highsun-butter-melon",
+      "src": "/design-mockups/high sun - 1717-heavyweight/1717-highsun-butter-melon.jpg",
+      "title": "Highsun Butter Melon",
+      "family": "High Sun"
+    },
+    {
+      "id": "mockup-1717-highsun-floblue",
+      "src": "/design-mockups/high sun - 1717-heavyweight/1717-highsun-floblue.jpg",
+      "title": "Highsun Floblue",
+      "family": "High Sun"
+    },
+    {
+      "id": "mockup-1717-highsun-ivory-ink",
+      "src": "/design-mockups/high sun - 1717-heavyweight/1717-highsun-ivory-ink.jpg",
+      "title": "Highsun Ivory Ink",
+      "family": "High Sun"
+    },
+    {
+      "id": "mockup-1717-highsun-ivory-melon",
+      "src": "/design-mockups/high sun - 1717-heavyweight/1717-highsun-ivory-melon.jpg",
+      "title": "Highsun Ivory Melon",
+      "family": "High Sun"
+    },
+    {
+      "id": "mockup-1717-highsun-lightgreen",
+      "src": "/design-mockups/high sun - 1717-heavyweight/1717-highsun-lightgreen.jpg",
+      "title": "Highsun Lightgreen",
+      "family": "High Sun"
+    },
+    {
+      "id": "mockup-1717-highsun-mustard",
+      "src": "/design-mockups/high sun - 1717-heavyweight/1717-highsun-mustard.jpg",
+      "title": "Highsun Mustard",
+      "family": "High Sun"
+    },
+    {
+      "id": "mockup-1717-highsun-pepper",
+      "src": "/design-mockups/high sun - 1717-heavyweight/1717-highsun-pepper.jpg",
+      "title": "Highsun Pepper",
+      "family": "High Sun"
+    }
+  ],
+  "sketches": [
+    {
+      "id": "sketch-artboard-1-copy-2",
+      "src": "/logo-sketches/Artboard 1 copy 2.svg",
+      "title": "Sketch 1 copy 2"
+    },
+    {
+      "id": "sketch-artboard-1-copy-3",
+      "src": "/logo-sketches/Artboard 1 copy 3.svg",
+      "title": "Sketch 1 copy 3"
+    },
+    {
+      "id": "sketch-artboard-1-copy",
+      "src": "/logo-sketches/Artboard 1 copy.svg",
+      "title": "Sketch 1 copy"
+    },
+    {
+      "id": "sketch-artboard-2",
+      "src": "/logo-sketches/Artboard 2.svg",
+      "title": "Sketch 2"
+    },
+    {
+      "id": "sketch-artboard-3",
+      "src": "/logo-sketches/Artboard 3.svg",
+      "title": "Sketch 3"
+    },
+    {
+      "id": "sketch-artboard-4",
+      "src": "/logo-sketches/Artboard 4.svg",
+      "title": "Sketch 4"
+    },
+    {
+      "id": "sketch-artboard-5-copy-2",
+      "src": "/logo-sketches/Artboard 5 copy 2.svg",
+      "title": "Sketch 5 copy 2"
+    },
+    {
+      "id": "sketch-artboard-5-copy-3",
+      "src": "/logo-sketches/Artboard 5 copy 3.svg",
+      "title": "Sketch 5 copy 3"
+    },
+    {
+      "id": "sketch-artboard-5-copy-4",
+      "src": "/logo-sketches/Artboard 5 copy 4.svg",
+      "title": "Sketch 5 copy 4"
+    },
+    {
+      "id": "sketch-artboard-5-copy-5",
+      "src": "/logo-sketches/Artboard 5 copy 5.svg",
+      "title": "Sketch 5 copy 5"
+    },
+    {
+      "id": "sketch-artboard-5-copy",
+      "src": "/logo-sketches/Artboard 5 copy.svg",
+      "title": "Sketch 5 copy"
+    },
+    {
+      "id": "sketch-artboard-5",
+      "src": "/logo-sketches/Artboard 5.svg",
+      "title": "Sketch 5"
+    },
+    {
+      "id": "sketch-artboard-6",
+      "src": "/logo-sketches/Artboard 6.svg",
+      "title": "Sketch 6"
+    },
+    {
+      "id": "sketch-artboard-7",
+      "src": "/logo-sketches/Artboard 7.svg",
+      "title": "Sketch 7"
+    },
+    {
+      "id": "sketch-artboard-8",
+      "src": "/logo-sketches/Artboard 8.svg",
+      "title": "Sketch 8"
+    },
+    {
+      "id": "sketch-artboard-9",
+      "src": "/logo-sketches/Artboard 9.svg",
+      "title": "Sketch 9"
+    },
+    {
+      "id": "sketch-v-copy-2",
+      "src": "/logo-sketches/v copy 2.svg",
+      "title": "Variant 2"
+    },
+    {
+      "id": "sketch-v-copy-3",
+      "src": "/logo-sketches/v copy 3.svg",
+      "title": "Variant 3"
+    },
+    {
+      "id": "sketch-v-copy-4",
+      "src": "/logo-sketches/v copy 4.svg",
+      "title": "Variant 4"
+    },
+    {
+      "id": "sketch-v-copy-5",
+      "src": "/logo-sketches/v copy 5.svg",
+      "title": "Variant 5"
+    },
+    {
+      "id": "sketch-v-copy",
+      "src": "/logo-sketches/v copy.svg",
+      "title": "Variant"
+    },
+    {
+      "id": "sketch-v",
+      "src": "/logo-sketches/v.svg",
+      "title": "Mark"
+    },
+    {
+      "id": "sketch-v-1",
+      "src": "/logo-sketches/v_1.svg",
+      "title": "Mark 1"
+    },
+    {
+      "id": "sketch-v-2",
+      "src": "/logo-sketches/v_2.svg",
+      "title": "Mark 2"
+    },
+    {
+      "id": "sketch-v-3",
+      "src": "/logo-sketches/v_3.svg",
+      "title": "Mark 3"
+    }
+  ],
+  "shirts": [
+    {
+      "id": "shirt-9018-youth-heavyweight-blossom",
+      "src": "/shirt-styles/9018-youth-heavyweight/9018-blossom.jpg",
+      "title": "Blossom",
+      "style": "9018 Youth Heavyweight"
+    },
+    {
+      "id": "shirt-9018-youth-heavyweight-butter",
+      "src": "/shirt-styles/9018-youth-heavyweight/9018-butter.jpg",
+      "title": "Butter",
+      "style": "9018 Youth Heavyweight"
+    },
+    {
+      "id": "shirt-9018-youth-heavyweight-flo-blue",
+      "src": "/shirt-styles/9018-youth-heavyweight/9018-flo-blue.jpg",
+      "title": "Flo Blue",
+      "style": "9018 Youth Heavyweight"
+    },
+    {
+      "id": "shirt-9018-youth-heavyweight-melon",
+      "src": "/shirt-styles/9018-youth-heavyweight/9018-melon.jpg",
+      "title": "Melon",
+      "style": "9018 Youth Heavyweight"
+    },
+    {
+      "id": "shirt-9018-youth-heavyweight-pepper",
+      "src": "/shirt-styles/9018-youth-heavyweight/9018-pepper.jpg",
+      "title": "Pepper",
+      "style": "9018 Youth Heavyweight"
+    },
+    {
+      "id": "shirt-9018-youth-heavyweight-terracotta",
+      "src": "/shirt-styles/9018-youth-heavyweight/9018-terracotta.jpg",
+      "title": "Terracotta",
+      "style": "9018 Youth Heavyweight"
+    },
+    {
+      "id": "shirt-9018-youth-heavyweight-violet",
+      "src": "/shirt-styles/9018-youth-heavyweight/9018-violet.jpg",
+      "title": "Violet",
+      "style": "9018 Youth Heavyweight"
+    },
+    {
+      "id": "shirt-1717-heavyweight-blossom",
+      "src": "/shirt-styles/1717-heavyweight/1717-blossom.jpg",
+      "title": "Blossom",
+      "style": "1717 Heavyweight"
+    },
+    {
+      "id": "shirt-1717-heavyweight-butter",
+      "src": "/shirt-styles/1717-heavyweight/1717-butter.jpg",
+      "title": "Butter",
+      "style": "1717 Heavyweight"
+    },
+    {
+      "id": "shirt-1717-heavyweight-dusk",
+      "src": "/shirt-styles/1717-heavyweight/1717-dusk.jpg",
+      "title": "Dusk",
+      "style": "1717 Heavyweight"
+    },
+    {
+      "id": "shirt-1717-heavyweight-flo-blue",
+      "src": "/shirt-styles/1717-heavyweight/1717-flo-blue.jpg",
+      "title": "Flo Blue",
+      "style": "1717 Heavyweight"
+    },
+    {
+      "id": "shirt-1717-heavyweight-island-reef",
+      "src": "/shirt-styles/1717-heavyweight/1717-island-reef.jpg",
+      "title": "Island Reef",
+      "style": "1717 Heavyweight"
+    },
+    {
+      "id": "shirt-1717-heavyweight-ivory",
+      "src": "/shirt-styles/1717-heavyweight/1717-ivory.jpg",
+      "title": "Ivory",
+      "style": "1717 Heavyweight"
+    },
+    {
+      "id": "shirt-1717-heavyweight-light-green",
+      "src": "/shirt-styles/1717-heavyweight/1717-light-green.jpg",
+      "title": "Light Green",
+      "style": "1717 Heavyweight"
+    },
+    {
+      "id": "shirt-1717-heavyweight-melon",
+      "src": "/shirt-styles/1717-heavyweight/1717-melon.jpg",
+      "title": "Melon",
+      "style": "1717 Heavyweight"
+    },
+    {
+      "id": "shirt-1717-heavyweight-mustard",
+      "src": "/shirt-styles/1717-heavyweight/1717-mustard.jpg",
+      "title": "Mustard",
+      "style": "1717 Heavyweight"
+    },
+    {
+      "id": "shirt-1717-heavyweight-pepper",
+      "src": "/shirt-styles/1717-heavyweight/1717-pepper.jpg",
+      "title": "Pepper",
+      "style": "1717 Heavyweight"
+    },
+    {
+      "id": "shirt-1717-heavyweight-terracotta",
+      "src": "/shirt-styles/1717-heavyweight/1717-terracotta.jpg",
+      "title": "Terracotta",
+      "style": "1717 Heavyweight"
+    },
+    {
+      "id": "shirt-1717-heavyweight-violet",
+      "src": "/shirt-styles/1717-heavyweight/1717-violet.jpg",
+      "title": "Violet",
+      "style": "1717 Heavyweight"
+    },
+    {
+      "id": "shirt-1717-heavyweight-yam",
+      "src": "/shirt-styles/1717-heavyweight/1717-yam.jpg",
+      "title": "Yam",
+      "style": "1717 Heavyweight"
+    },
+    {
+      "id": "shirt-1745-colorblast-youth-citrine",
+      "src": "/shirt-styles/1745-colorblast-youth/1745Y-citrine.jpg",
+      "title": "Citrine",
+      "style": "1745 Colorblast Youth"
+    },
+    {
+      "id": "shirt-1745-colorblast-youth-fiji-blue",
+      "src": "/shirt-styles/1745-colorblast-youth/1745Y-fiji-blue.jpg",
+      "title": "Fiji Blue",
+      "style": "1745 Colorblast Youth"
+    },
+    {
+      "id": "shirt-1745-colorblast-youth-hibiscus",
+      "src": "/shirt-styles/1745-colorblast-youth/1745Y-hibiscus.jpg",
+      "title": "Hibiscus",
+      "style": "1745 Colorblast Youth"
+    },
+    {
+      "id": "shirt-1745-colorblast-youth-umber",
+      "src": "/shirt-styles/1745-colorblast-youth/1745Y-umber.jpg",
+      "title": "Umber",
+      "style": "1745 Colorblast Youth"
+    },
+    {
+      "id": "shirt-30223cl-womens-boxy-ivory",
+      "src": "/shirt-styles/30223CL-womens-boxy/3023-ivory.jpg",
+      "title": "Ivory",
+      "style": "Women's Boxy"
+    },
+    {
+      "id": "shirt-30223cl-womens-boxy-neon-cantaloupe",
+      "src": "/shirt-styles/30223CL-womens-boxy/3023-neon-cantaloupe.jpg",
+      "title": "Neon Cantaloupe",
+      "style": "Women's Boxy"
+    },
+    {
+      "id": "shirt-30223cl-womens-boxy-neon-yellow",
+      "src": "/shirt-styles/30223CL-womens-boxy/3023-neon-yellow.jpg",
+      "title": "Neon Yellow",
+      "style": "Women's Boxy"
+    },
+    {
+      "id": "shirt-30223cl-womens-boxy-pepper",
+      "src": "/shirt-styles/30223CL-womens-boxy/3023-pepper.jpg",
+      "title": "Pepper",
+      "style": "Women's Boxy"
+    },
+    {
+      "id": "shirt-30223cl-womens-boxy-rose-quartz",
+      "src": "/shirt-styles/30223CL-womens-boxy/3023-rose-quartz.jpg",
+      "title": "Rose Quartz",
+      "style": "Women's Boxy"
+    },
+    {
+      "id": "shirt-1745-colorblast-amethyst",
+      "src": "/shirt-styles/1745-colorblast/1745-amethyst.jpg",
+      "title": "Amethyst",
+      "style": "1745 Colorblast"
+    },
+    {
+      "id": "shirt-1745-colorblast-hibiscus",
+      "src": "/shirt-styles/1745-colorblast/1745-hibiscus.jpg",
+      "title": "Hibiscus",
+      "style": "1745 Colorblast"
+    },
+    {
+      "id": "shirt-1745-colorblast-seaglass",
+      "src": "/shirt-styles/1745-colorblast/1745-seaglass.jpg",
+      "title": "Seaglass",
+      "style": "1745 Colorblast"
+    },
+    {
+      "id": "shirt-1745-colorblast-smoke",
+      "src": "/shirt-styles/1745-colorblast/1745-smoke.jpg",
+      "title": "Smoke",
+      "style": "1745 Colorblast"
+    },
+    {
+      "id": "shirt-1745-colorblast-umber",
+      "src": "/shirt-styles/1745-colorblast/1745-umber.jpg",
+      "title": "Umber",
+      "style": "1745 Colorblast"
+    },
+    {
+      "id": "shirt-1745-colorblast-citrine",
+      "src": "/shirt-styles/1745-colorblast/1745Y-citrine.jpg",
+      "title": "Citrine",
+      "style": "1745 Colorblast"
+    }
+  ]
+}
