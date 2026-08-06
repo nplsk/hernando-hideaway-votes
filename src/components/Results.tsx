@@ -1,6 +1,7 @@
 import type { GalleryItem } from './GalleryCard'
 import type { VoteRow } from '../lib/supabase'
 import type { Category } from '../hooks/useVotes'
+import { VoterChips } from './VoterChips'
 
 type Props = {
   items: GalleryItem[]
@@ -20,6 +21,14 @@ function categoryOf(id: string): Category {
   if (id.startsWith('sketch-')) return 'sketches'
   if (id.startsWith('shirt-')) return 'shirts'
   return 'mockups'
+}
+
+function votersForItem(votes: VoteRow[], itemId: string) {
+  const map = new Map<string, string>()
+  for (const v of votes) {
+    if (v.item_id === itemId) map.set(v.voter_id, v.voter_name)
+  }
+  return [...map.entries()].map(([id, name]) => ({ id, name }))
 }
 
 export function Results({ items, votes, counts, myVotes, onOpen }: Props) {
@@ -64,25 +73,29 @@ export function Results({ items, votes, counts, myVotes, onOpen }: Props) {
                   <p className="results__empty">No favorites in this category yet.</p>
                 ) : (
                   <ol className="results__list">
-                    {rows.map(({ item, count }, i) => (
-                      <li key={item.id}>
-                        <button
-                          type="button"
-                          className="results__row"
-                          onClick={() => onOpen(item, rows.map((r) => r.item))}
-                        >
-                          <span className="results__rank">{i + 1}</span>
-                          <img src={item.src} alt="" className="results__thumb" />
-                          <div className="results__info">
-                            <strong>{item.title}</strong>
-                            <span>{item.family || item.style || 'Design'}</span>
-                          </div>
-                          <span className="results__count">
-                            {count} {count === 1 ? 'vote' : 'votes'}
-                          </span>
-                        </button>
-                      </li>
-                    ))}
+                    {rows.map(({ item, count }, i) => {
+                      const itemVoters = votersForItem(votes, item.id)
+                      return (
+                        <li key={item.id} className="results__item">
+                          <button
+                            type="button"
+                            className="results__row"
+                            onClick={() => onOpen(item, rows.map((r) => r.item))}
+                          >
+                            <span className="results__rank">{i + 1}</span>
+                            <img src={item.src} alt="" className="results__thumb" />
+                            <div className="results__info">
+                              <strong>{item.title}</strong>
+                              <span>{item.family || item.style || 'Design'}</span>
+                            </div>
+                            <span className="results__count">
+                              {count} {count === 1 ? 'vote' : 'votes'}
+                            </span>
+                          </button>
+                          <VoterChips voters={itemVoters} className="results__item-chips" />
+                        </li>
+                      )
+                    })}
                   </ol>
                 )}
               </div>
@@ -123,11 +136,13 @@ export function Results({ items, votes, counts, myVotes, onOpen }: Props) {
         <section className="results__block">
           <h2>Voters</h2>
           <div className="results__voters">
-            {[...voters.values()].sort().map((name) => (
-              <span key={name} className="results__voter">
-                {name}
-              </span>
-            ))}
+            {[...voters.entries()]
+              .sort((a, b) => a[1].localeCompare(b[1]))
+              .map(([id, name]) => (
+                <span key={id} className="results__voter">
+                  {name}
+                </span>
+              ))}
           </div>
         </section>
       )}
