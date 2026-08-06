@@ -31,6 +31,7 @@ export default function App() {
   const [familyFilter, setFamilyFilter] = useState('All')
   const [styleFilter, setStyleFilter] = useState('All')
   const [active, setActive] = useState<GalleryItem | null>(null)
+  const [lightboxNav, setLightboxNav] = useState<GalleryItem[] | null>(null)
 
   const { votes, myVotes, counts, toggle, loading, error, voters } = useVotes(voter)
 
@@ -91,12 +92,23 @@ export default function App() {
         ? 'shirts'
         : 'mockups'
 
+  const openItem = (item: GalleryItem, navItems?: GalleryItem[]) => {
+    setActive(item)
+    setLightboxNav(navItems ?? null)
+  }
+
+  const closeLightbox = () => {
+    setActive(null)
+    setLightboxNav(null)
+  }
+
   const lightboxItems =
-    categoryForActive === 'sketches'
+    lightboxNav ??
+    (categoryForActive === 'sketches'
       ? sketches
       : categoryForActive === 'shirts'
         ? filteredShirts
-        : filteredMockups
+        : filteredMockups)
 
   if (!voter) {
     return (
@@ -137,7 +149,10 @@ export default function App() {
             key={t.id}
             type="button"
             className={`tabs__btn ${tab === t.id ? 'is-active' : ''}`}
-            onClick={() => setTab(t.id)}
+            onClick={() => {
+              setTab(t.id)
+              closeLightbox()
+            }}
           >
             {t.label}
             {t.id !== 'results' && (
@@ -192,7 +207,7 @@ export default function App() {
                     voted={myVotes.has(item.id)}
                     count={counts.get(item.id) ?? 0}
                     onToggle={() => void toggle(item.id, 'mockups')}
-                    onOpen={() => setActive(item)}
+                    onOpen={() => openItem(item)}
                   />
                 ))}
               </div>
@@ -222,7 +237,7 @@ export default function App() {
                     voted={myVotes.has(item.id)}
                     count={counts.get(item.id) ?? 0}
                     onToggle={() => void toggle(item.id, 'sketches')}
-                    onOpen={() => setActive(item)}
+                    onOpen={() => openItem(item)}
                   />
                 ))}
               </div>
@@ -263,7 +278,7 @@ export default function App() {
                     voted={myVotes.has(item.id)}
                     count={counts.get(item.id) ?? 0}
                     onToggle={() => void toggle(item.id, 'shirts')}
-                    onOpen={() => setActive(item)}
+                    onOpen={() => openItem(item)}
                   />
                 ))}
               </div>
@@ -278,7 +293,13 @@ export default function App() {
               exit={{ opacity: 0, y: -8 }}
               transition={{ duration: 0.25 }}
             >
-              <Results items={allItems} votes={votes} counts={counts} myVotes={myVotes} />
+              <Results
+                items={allItems}
+                votes={votes}
+                counts={counts}
+                myVotes={myVotes}
+                onOpen={openItem}
+              />
             </motion.section>
           )}
         </AnimatePresence>
@@ -294,7 +315,7 @@ export default function App() {
         sketch={active?.id.startsWith('sketch-')}
         voted={active ? myVotes.has(active.id) : false}
         count={active ? (counts.get(active.id) ?? 0) : 0}
-        onClose={() => setActive(null)}
+        onClose={closeLightbox}
         onNavigate={setActive}
         onToggle={() => {
           if (!active) return
