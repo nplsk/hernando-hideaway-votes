@@ -88,11 +88,13 @@ export function Results({ items, votes, counts, myVotes, onOpen }: Props) {
                               <strong>{item.title}</strong>
                               <span>{item.family || item.style || 'Design'}</span>
                             </div>
+                          </button>
+                          <div className="results__meta">
                             <span className="results__count">
                               {count} {count === 1 ? 'vote' : 'votes'}
                             </span>
-                          </button>
-                          <VoterChips voters={itemVoters} className="results__item-chips" />
+                            <VoterChips voters={itemVoters} className="results__item-chips" />
+                          </div>
                         </li>
                       )
                     })}
